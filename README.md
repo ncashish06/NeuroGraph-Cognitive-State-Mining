@@ -130,6 +130,7 @@ NeuroGraph-Cognitive-State-Mining/
 ├── data/
 │   ├── metainfo.xls               # Subject metadata (URSI, Sex, Age, FSIQ, CAQ, Big Five, etc.)
 │   └── smallgraphs/               # Per-subject .mat files containing 'fibergraph' sparse matrices
+├── visualization/                 # Brain connectivity heatmaps
 ├── LICENSE
 └── README.md
 ```
